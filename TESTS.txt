@@ -1,0 +1,20 @@
+PASS Initial state and 24 objects
+PASS Touch navigation shop
+PASS Buy and place olive tree
+PASS Occupied tile rejected
+PASS Move object
+PASS Store object
+PASS Five prayers and one-time bonus
+PASS Dhikr bonus and reset protection
+PASS Quran duplicate protection
+PASS Daily mission bonus
+PASS Expand plot
+PASS Malformed saves rejected
+PASS Language Turkish and English
+PASS Ad cancellation prevents reward
+PASS Ad reward after timer
+PASS Night toggle
+PASS Save serialization (mocked storage)
+PASS No uncaught JS errors
+Errors: []
+Local HTTP blocked by administrator. Direct HTML with mocked storage; offline, reload persistence, API live, audio quality, actual device and installation not tested.
